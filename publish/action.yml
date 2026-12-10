@@ -35,7 +35,7 @@ runs:
     # The venv is cached in the calling repository, keyed by droch-shuil and Python.
     - name: Restore droch-shuil
       id: cache
-      uses: actions/cache@v4
+      uses: actions/cache@v6
       with:
         path: ~/.suil-venv
         key: suil-${{ runner.os }}-py${{ steps.python.outputs.python-version }}-${{ steps.suil.outputs.version }}
